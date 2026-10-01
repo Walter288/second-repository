@@ -1,0 +1,3 @@
+--- Q: What is the destination of the oldest person ?
+
+--- A: Let's ask SQL Server and find out...
